@@ -1,0 +1,268 @@
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url('CDMX.jpg'); /* Asegúrate de que esta imagen exista */
+    background-size: cover;
+    background-position: center;
+    color: #333333;
+}
+
+.login-container {
+    background-color: rgba(236, 230, 230, 0.2); /* Nivel de transparencia (20%) */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 40px;
+    width: 380px;
+    text-align: center;
+    backdrop-filter: blur(5px);
+}
+
+.login-box h1 {
+    font-size: 2.2em;
+    color: #ffffff;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+/* 🎨 ESTILO PARA EL LOGO */
+.login-icon {
+    text-align: center;
+    margin: 0 auto 20px auto;
+}
+
+.login-icon img {
+    max-width: 75px; /* Tamaño del logo. AJUSTA ESTE VALOR si es necesario. */
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+/* -------------------- */
+
+.login-box .account-question {
+    font-size: 1em;
+    color: #ffffff;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-group input {
+    width: calc(100% - 20px);
+    padding: 12px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    background-color: #f7f7f7;
+    outline: none;
+}
+
+.input-group input:focus {
+    border-color: #FFC1A6;
+    box-shadow: 0 0 5px rgba(255, 193, 166, 0.5);
+}
+
+.password-toggle {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #999;
+}
+
+.sign-in-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #5b5a5e; /* Color del botón (gris oscuro/púrpura) */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-bottom: 20px;
+    /* 🔑 REGLAS para centrar el icono y texto */
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+}
+
+/* 🔑 Estilo para el espacio entre el icono y el texto */
+.sign-in-button i {
+    margin-right: 8px; 
+    font-size: 1.2em;
+}
+
+.sign-in-button:hover {
+    background-color: #362a49;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    font-size: 0.9em;
+}
+
+/* Estilo unificado para "Registrarse" y "Recuperar Contraseña" */
+.forgot-password { 
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+/* =================================================== */
+/* === ESTILOS ESPECÍFICOS PARA menu.html (Bienvenida) === */
+/* =================================================== */
+
+/* Asegura que el título de bienvenida se vea bien */
+.welcome-content h2 {
+    font-size: 1em;
+    color: #fdfcfc;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+/* Estilo para los párrafos de bienvenida */
+.welcome-content p {
+    font-size: 1em;
+    color: #ffffff;
+    line-height: 1.5;
+    margin-bottom: 5px;
+}
+
+/* 🔑 BLOQUE PARA LOS BOTONES DE MENÚ EN COLUMNA */
+.menu-buttons {
+    display: flex;
+    flex-direction: column; /* Apila los botones verticalmente */
+    gap: 10px; /* Espacio entre los botones */
+    margin: 30px 0 30px 0;
+}
+
+/* Es crucial que los enlaces dentro de este contenedor se comporten como bloques */
+.menu-buttons .menu-button {
+    text-decoration: none;
+    display: block; /* Hace que cada botón ocupe todo el ancho */
+    /* El resto del estilo es tomado de .sign-in-button */
+}
+/* -------------------------------------------------------- */
+
+/* Estilo para el botón SIGUIENTE/REGRESAR (APLICACIÓN GLOBAL) */
+.next-button {
+    background-color: #5b5a5e; /* Color púrpura/gris oscuro */
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-decoration: none; /* Quitar el subrayado del enlace */
+
+    /* 🔑 REGLAS CLAVE PARA UNIFICAR EL ANCHO Y ALINEACIÓN */
+    width: 100%;             /* 1. Fuerza el ancho al 100% */
+    display: flex;           /* 2. Usa flexbox para centrar el contenido */
+    align-items: center;     /* 3. Centra verticalmente */
+    justify-content: center; /* 4. Centra horizontalmente el icono y el texto */
+}
+
+.next-button:hover {
+    background-color: #362a49; /* Tono más oscuro al pasar el ratón */
+}
+
+/* Estilo para el pie de página (parte inferior de la caja) */
+.menu-footer {
+    border-top: 1px solid rgba(0, 0, 0, 0.1); /* Separador sutil */
+    padding-top: 20px;
+    margin-top: 20px;
+    font-size: 0.8em;
+    color: #ffffff;
+    text-align: center;
+}
+
+.menu-footer img {
+    max-width: 100px; /* Tamaño del logo pequeño en el pie de página */
+    height: auto;
+    margin-top: 5px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* =================================================== */
+/* === ESTILOS ESPECÍFICOS PARA registro.html (Registro) === */
+/* =================================================== */
+
+/* Contenedor para los dos botones principales (Registrar y Regresar) */
+.register-buttons {
+    display: flex;
+    flex-direction: column; /* Coloca los botones en columna */
+    gap: 15px; /* Espacio entre los botones */
+    margin: 30px 0;
+}
+
+/* Estilo para los enlaces/botones dentro del contenedor de registro */
+.register-button {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%; /* Asegura que ambos botones tengan el 100% de ancho */
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+/* Estilo para el botón REGISTRAR (reutiliza sign-in-button) */
+.register-buttons .sign-in-button {
+    /* No requiere más estilos */
+}
+
+/* ❌ ESTE BLOQUE FUE ELIMINADO POR SER REDUNDANTE:
+.register-buttons .next-button {
+    background-color: #5b5a5e;
+    color: white;
+}
+*/
+
+.register-buttons .next-button:hover {
+    background-color: #362a49; /* Tono más oscuro al pasar el ratón */
+}
+
+/* Estilo para los iconos dentro de los botones de registro */
+.register-button i {
+    margin-right: 8px; 
+    font-size: 1.2em;
+}
+
+/* Estilo para el Aviso de Privacidad */
+.register-footer {
+    padding-top: 10px;
+    text-align: center;
+}
+
+.privacy-notice {
+    font-size: 0.85em;
+    color: #ffffff;
+    text-decoration: underline;
+    transition: color 0.3s ease;
+}
+
+.privacy-notice:hover {
+    color: #FFC1A6;
+}

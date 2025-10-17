@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Exitoso - SICOR</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        /* CSS para que el fondo se parezca al de recuperación */
+        body {
+            /* Puedes usar una imagen de fondo o un color sólido */
+            background-image: url('tu_imagen_de_fondo.jpg'); /* Reemplaza con tu imagen */
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Estilo del cuadro del mensaje (similar a login-box) */
+        .message-box {
+            background: rgba(255, 255, 255, 0.9); /* Fondo blanco semi-transparente */
+            padding: 40px 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            width: 350px; /* Ancho similar al cuadro de login/recuperación */
+        }
+        
+        .success-icon {
+            color: #2ECC71; /* Un color verde para éxito */
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        .message-box h1 {
+            color: #333;
+            font-size: 1.8em;
+            margin-bottom: 10px;
+        }
+
+        .message-box p {
+            color: #666;
+            margin-bottom: 30px;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+    <div class="message-container"> 
+        <div class="message-box">
+            
+            <div class="login-icon">
+                <img src="logo_pjcdmx.jpg" alt="Logo PJCDMX" style="max-width: 70px; margin-bottom: 10px;">
+            </div>
+
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            
+            <h1>¡Registro Exitoso!</h1>
+            
+            <p>
+                Si deseas iniciar sesión da clic en la siguiente opción.
+            </p>
+            
+            <button 
+                type="button" 
+                onclick="window.location.href='login.html'" 
+                class="sign-in-button register-button" 
+                style="width: 100%;"
+            >
+                <i class="fas fa-arrow-left"></i> Volver al inicio.
+            </button>
+            
+        </div>
+    </div>
+</body>
+</html>

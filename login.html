@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SICOR</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-box">
+            <h1>SISTEMA SICOR</h1>
+            
+            <div class="login-icon">
+                <img src="logo_pjcdmx.jpg" alt="Logo PJCDMX">
+            </div> 
+            
+            <p class="account-question">¿Tienes una cuenta?</p>
+            
+            <form action="menu.html" method="get">
+                <div class="input-group">
+                    <input type="text" placeholder="Usuario" required>
+                </div> 
+                
+                <div class="input-group">
+                    <input type="password" placeholder="Password" required id="passwordInput">
+                    <span class="password-toggle" id="togglePassword"><i class="fas fa-eye"></i></span>
+                </div>
+                
+                <button type="submit" class="sign-in-button">
+                    <i class="fas fa-sign-in-alt"></i> Ingresar
+                </button>
+            </form>
+            
+            <div class="options">
+                <a href="registro.html" class="forgot-password">Registrarse</a>
+                <a href="recupera_contrasena.html" class="forgot-password">Recuperar Contraseña</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const togglePassword = document.getElementById('togglePassword');
+        const passwordInput = document.getElementById('passwordInput');
+        const eyeIcon = togglePassword.querySelector('i');
+
+        togglePassword.addEventListener('click', function (e) {
+            // Cambia el tipo de input entre 'password' y 'text'
+            const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
+            passwordInput.setAttribute('type', type);
+            
+            // Cambia el icono del ojo (cerrado/abierto)
+            eyeIcon.classList.toggle('fa-eye-slash');
+            eyeIcon.classList.toggle('fa-eye');
+        });     
+    </script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Obtener el formulario por su etiqueta (asumiendo que solo tienes un formulario de login)
+            const form = document.querySelector('form');
+            
+            // Si el formulario existe, reiniciarlo
+            if (form) {
+                form.reset();
+            }
+        });
+        
+    </script>
+</body>
+</html>

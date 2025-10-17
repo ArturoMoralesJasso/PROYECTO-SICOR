@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultar Expediente - SICOR</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="login-container"> 
+        <div class="login-box register-box"> 
+            
+            <div class="login-icon">
+                <img src="logo_pjcdmx.jpg" alt="Logo PJCDMX">
+            </div>
+            
+            <h1>Consultar Expediente</h1>
+            
+            <p class="account-question">Ingresa los datos del expediente para realizar la búsqueda.</p>
+            
+            <form action="acuerdo.pdf" method="get" target="_blank">
+                
+                <div class="input-group">
+                    <input type="text" placeholder="Número de Expediente" required name="num_expediente">
+                </div>
+                
+                <div class="input-group">
+                    <input type="number" placeholder="Año del Expediente (ej: 2023)" required name="anio_expediente" min="1900" max="2100">
+                </div>
+                
+                <div class="input-group">
+                    <input type="text" placeholder="Juzgado o Sala" required name="juzgado_sala">
+                </div>
+                
+                <div class="input-group">
+                    <select name="materia" required class="input-select">
+                        <option value="" disabled selected>Selecciona Materia</option>
+                        <option value="civil">Civil</option>
+                        <option value="familiar">Familiar</option>
+                        <option value="mercantil">Mercantil</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="codigo_captcha">Captcha</label> 
+    
+                    <div style="
+                    height: 35px; 
+                    background-color: #f0f0f0; 
+                    border: 1px solid #ccc; 
+                    text-align: center; 
+                    line-height: 35px; 
+                    color: #C0392B; 
+                    font-weight: bold; 
+                    font-size: 1.2rem; 
+                    overflow: hidden; /* Asegura que el texto inclinado no se salga */
+                    ">
+                    <span style="
+                    display: inline-block; 
+                    color: #C0392B; 
+                    font-weight: bold; 
+                    font-size: 1.2rem; 
+                    transform: skewX(-15deg); /* Solo el texto está sesgado */
+                    padding: 0 5px; /* Pequeño espacio para el texto */
+                    ">    
+                    XINX
+                    </div>
+</div>
+          
+                <div class="input-group">
+                    <input type="text" placeholder="Escribe el código de arriba" required name="codigo_captcha">
+                </div>
+                
+                <div class="register-buttons">
+                    <button type="submit" class="sign-in-button register-button">
+                        <i class="fas fa-search"></i> Buscar
+                    </button>
+                    
+                    <button type="reset" class="next-button register-button">
+                        <i class="fas fa-undo-alt"></i> Deshacer
+                    </button>
+
+                    <button 
+                        type="button" 
+                        onclick="window.location.href='menu.html'" 
+                        class="next-button register-button">
+                        <i class="fas fa-arrow-left"></i> Regresar
+                    </button>
+
+                    <button 
+                        type="button" 
+                        onclick="window.location.href='login.html'" 
+                        class="sign-in-button register-button">
+                        <i class="fas fa-sign-out-alt"></i> Salir
+                    </button>
+                </div>               
+            </form>
+
+            <div class="register-footer">
+                <a 
+                    href="https://poderjudicialcdmx.gob.mx/unidadtransparencia/wp-content/uploads/AVISO_PRIVACIDAD_INTEGRAL_FIRMA_JUDICIAL.pdf"
+                    target="_blank" 
+                    class="privacy-notice"
+                >
+                    Aviso de privacidad
+                </a>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

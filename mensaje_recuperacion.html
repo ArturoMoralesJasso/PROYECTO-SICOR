@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperación Exitosa - SICOR</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* 🔑 CORRECCIÓN 1: Estilo para que el contenedor centralice el contenido */
+        .login-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            /* Si tu body tiene un fondo o color, se verá aquí */
+            background-color: #f7f7f7; /* Fondo neutro si no quieres imagen */
+        }
+
+        /* 🔑 CORRECCIÓN 2: Estilo del cuadro del mensaje (similar al login) */
+        /* Usamos 'login-box' pero lo ajustamos si es necesario */
+        .login-box {
+            padding: 40px 30px; /* Asegura un buen padding */
+            text-align: center;
+            width: 350px;
+        }
+
+        /* 🔑 CORRECCIÓN 3: Ajustes del contenido del mensaje */
+        .message-content {
+            padding: 20px 0 30px 0; /* Más espacio debajo */
+            text-align: center;
+        }
+        
+        .message-content h2 {
+            font-size: 1.5em;
+            color: #333; /* Texto oscuro para que se vea dentro de la caja blanca/clara */
+            font-weight: 600;
+        }
+        
+        .message-icon {
+            font-size: 3.5em; /* Icono un poco más grande */
+            color: #2ECC71; /* Verde de éxito */
+            margin-bottom: 15px;
+        }
+
+        .menu-footer {
+             margin-top: 30px;
+             color: #666;
+             font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container"> 
+        <div class="login-box message-success-box"> 
+            
+            <div class="login-icon">
+                <img src="logo_pjcdmx.jpg" alt="Logo PJCDMX">
+            </div>
+            
+            <div class="message-content">
+                <div class="message-icon"><i class="fas fa-check-circle"></i></div>
+                
+                <h2>Envío de contraseña al correo registrado</h2>
+                
+                <p style="color: #666; margin-top: 15px;">
+                    Hemos enviado un enlace seguro para que puedas restablecer tu contraseña. Revisa tu bandeja de entrada.
+                </p>
+            </div>
+            
+            <button 
+                type="button" 
+                onclick="window.location.href='login.html'" 
+                class="next-button register-button"
+            >
+                <i class="fas fa-arrow-left"></i> Regresar
+            </button>
+            
+            <div class="menu-footer">
+                <p>Poder Judicial de la Ciudad de México</p>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
